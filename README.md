@@ -1,32 +1,36 @@
-# MCP73871 Li-ion Battery Charger
+# MCP73871 Li-Ion Battery Charger
 
-A custom-designed Li-ion battery charging and power-path management circuit based on the **MCP73871** charge management controller.
+A custom-designed single-cell Li-ion battery charging circuit based on the MCP73871 charge management controller.
 
 ## Project Overview
 
-This project focuses on designing a compact battery charging PCB with integrated power-path management using KiCad.
+This project involves designing a custom PCB for Li-ion battery charging and power-path management using the MCP73871 IC.
 
-## Main Features
+The design is developed using KiCad.
 
-- MCP73871 Li-ion battery charge management
-- Integrated load sharing / power-path management
+## Key Features
+
+- MCP73871-based battery charging
+- Single-cell Li-ion battery support
+- Integrated power-path management
 - USB-C input interface
-- Battery charging and protection-related circuitry
-- Custom PCB designed using KiCad
+- Custom PCB design
 
 ## Hardware Design
 
-- EDA Software: KiCad
-- Charging IC: MCP73871
-- Battery Chemistry: Li-ion
-- Battery Configuration: 1S
+| Parameter | Details |
+|---|---|
+| Charging IC | MCP73871 |
+| Battery Configuration | 1S Li-ion |
+| Nominal Battery Voltage | 3.7V |
+| Design Software | KiCad |
+| PCB Status | In Development |
 
 ## Repository Structure
 
-- `Hardware/` – KiCad schematic and PCB files
-- `Fabrication/` – Gerber and drill files
-- `Documentation/` – Design documentation and renders
-- `BOM.csv` – Bill of Materials
+- `battery charger circuit.kicad_pro` – KiCad project
+- `battery charger circuit.kicad_sch` – Circuit schematic
+- `battery charger circuit.kicad_pcb` – PCB layout
 
 ## Project Status
 
